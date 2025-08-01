@@ -1,0 +1,49 @@
+extends base.pug
+
+block scripts 
+    script(src='../static/index.js')
+
+block style
+        link(rel='stylesheet', href='../static/styleContact.css') 
+        //- this is okay/running  👍✅
+
+        //- include ../static/style.css
+
+block content 
+    //- h1 Contact Us 
+    nav#navbar
+            ul
+                div#logo
+                    img(src="../static/img/logo.jpg")
+                    | HDA
+                li #[a(href="/") Home]
+                li #[a(href="/") About]
+                li #[a(href="/") Services]
+                li #[a(href="/") Class Info]
+                li #[a(href="/") Contact Us]
+    div.container
+        h1 Contact Us 
+        form(action= "/contact", method= "post", class= "myForm")
+            <input type="text"class= "name" name="name" placeholder="Enter your name..">
+            <input type="phone" class= "myInput" name="phone" placeholder="Enter your name..">
+            <input type="email" class= "myInput" name="email" placeholder="Enter your email..">
+            <input type="text" class= 'Fname' name="Fname" placeholder="Your name..">
+            button(class="btn")
+                | Submit
+    footer.foot  CodewithHarry© All rights reserved
+    //- div
+    //-         label(for="male") Your gender:
+    //-         br
+    //-         label(for="male") Male
+    //-         br
+    //-         input(type="radio", id="male", name="gender", value="male")
+    //-         br
+
+    //-         label(for="female") Female
+    //-         br
+    //-         input(type="radio", id="female", name="gender", value="female")
+    //-         br
+    //-         label(for="other") Other
+    //-         br
+    //-         input(type="radio", id="other", name="gender", value="other")     
+    //-         br
